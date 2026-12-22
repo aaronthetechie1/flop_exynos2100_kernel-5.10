@@ -132,6 +132,7 @@ int ksu_susfs_handle_cmd(unsigned int cmd, void __user **arg)
 }
 
 #ifdef KSU_NO_PREINIT
+struct user_arg_ptr;
 int ksu_setup_preinit_file(struct filename **filename_ptr, struct user_arg_ptr *argv_user)
 {
 	return 0;
