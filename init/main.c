@@ -1296,6 +1296,7 @@ asmlinkage __visible void __init __no_sanitize_address start_kernel(void)
 #endif
 	/* parameters may set static keys */
 	jump_label_init();
+	apply_uname_bpf_spoof_default();
 	parse_early_param();
 	aosp_nodrm = READ_ONCE(aosp_nodrm_default_arg[sizeof("aosp_nodrm=") - 1]) == '1';
 	after_dashes = parse_args("Booting kernel",
@@ -1319,7 +1320,6 @@ asmlinkage __visible void __init __no_sanitize_address start_kernel(void)
 	apply_init_protection_default();
 	apply_init_debug_default();
 	apply_superfloppy_default();
-	apply_uname_bpf_spoof_default();
 #if !defined(CONFIG_DEFAULT_SUPPORT_AOSP)
 	apply_aosp_mode_default();
 #endif
