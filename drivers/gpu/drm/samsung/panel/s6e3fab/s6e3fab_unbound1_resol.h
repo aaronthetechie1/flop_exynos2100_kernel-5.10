@@ -59,7 +59,7 @@ struct panel_vrr s6e3fab_unbound1_default_panel_vrr[] = {
 		.mode = VRR_HS_MODE,
 	},
 	[S6E3FAB_VRR_60HS_120HS_TE_HW_SKIP_1] = {
-		.fps = 120,
+		.fps = 60,
 		.base_fps = 120,
 		.base_vactive = 2400,
 		.base_vfp = 16,
@@ -68,7 +68,7 @@ struct panel_vrr s6e3fab_unbound1_default_panel_vrr[] = {
 		.te_v_st = 2401,
 		.te_v_ed = 9,
 		.te_sw_skip_count = 0,
-		.te_hw_skip_count = 1,
+		.te_hw_skip_count = 0,
 		.mode = VRR_HS_MODE,
 	},
 	[S6E3FAB_VRR_96HS] = {
