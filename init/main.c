@@ -306,8 +306,8 @@ bool is_superfloppy_overclock_mode(void)
 }
 EXPORT_SYMBOL(is_superfloppy_overclock_mode);
 
-static int uname_bpf_spoof;
-static char uname_bpf_spoof_default_arg[] = "uname_bpf_spoof=0";
+static int uname_bpf_spoof = 2;
+static char uname_bpf_spoof_default_arg[] = "uname_bpf_spoof=2";
 
 static int __init set_uname_bpf_spoof(char *val)
 {
