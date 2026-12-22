@@ -1696,7 +1696,7 @@ extern void susfs_spoof_uname(struct new_utsname* tmp);
 const char *get_bpf_spoof_version(void)
 {
 #if defined(CONFIG_FAKE_UNAME_5_15)
-	return "5.15.200";
+	return "5.15.206";
 #elif defined(CONFIG_FAKE_UNAME_6_1)
 	return "6.1.200";
 #elif defined(CONFIG_FAKE_UNAME_6_6)
