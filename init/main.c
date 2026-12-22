@@ -1297,6 +1297,7 @@ asmlinkage __visible void __init __no_sanitize_address start_kernel(void)
 	/* parameters may set static keys */
 	jump_label_init();
 	apply_uname_bpf_spoof_default();
+	apply_mali_version_default();
 	parse_early_param();
 	aosp_nodrm = READ_ONCE(aosp_nodrm_default_arg[sizeof("aosp_nodrm=") - 1]) == '1';
 	after_dashes = parse_args("Booting kernel",
@@ -1314,7 +1315,6 @@ asmlinkage __visible void __init __no_sanitize_address start_kernel(void)
 	apply_mass_storage_hack_default();
 	apply_default_sbwc_mode_default();
 	apply_panel_legacy_mode_default();
-	apply_mali_version_default();
 	apply_usb_aoffload_disable_default();
 	apply_usb_sl_disable_default();
 	apply_init_protection_default();
